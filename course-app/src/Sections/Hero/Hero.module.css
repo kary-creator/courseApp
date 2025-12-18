@@ -1,0 +1,396 @@
+/* Hero.module.css */
+
+.hero {
+  background: linear-gradient(180deg, #F8F9FA 0%, #FFFFFF 100%);
+  position: relative;
+  padding: 80px 0 100px;
+  overflow: hidden;
+  min-height: 600px;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+/* ========== LEFT CONTENT ========== */
+
+.leftContent {
+  flex: 1;
+  max-width: 550px;
+  position: relative;
+  z-index: 2;
+}
+
+.decorativeBirds {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  font-size: 24px;
+}
+
+.bird {
+  display: inline-block;
+  animation: float 3s ease-in-out infinite;
+}
+
+.bird:nth-child(2) {
+  animation-delay: 0.5s;
+}
+
+.bird:nth-child(3) {
+  animation-delay: 1s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.mainHeading {
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #1A1A1A;
+  margin-bottom: 24px;
+  letter-spacing: -0.5px;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #666666;
+  margin-bottom: 32px;
+  max-width: 480px;
+}
+
+/* ========== CTA BUTTONS ========== */
+
+.ctaButtons {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.btnPrimary,
+.btnSecondary {
+  padding: 14px 32px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.btnPrimary {
+  background: linear-gradient(135deg, #FF9800 0%, #FF6F00 100%);
+  color: #FFFFFF;
+  box-shadow: 0 4px 15px rgba(255, 152, 0, 0.3);
+}
+
+.btnPrimary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 152, 0, 0.4);
+}
+
+.btnSecondary {
+  background: linear-gradient(135deg, #00BFA5 0%, #00897B 100%);
+  color: #FFFFFF;
+  box-shadow: 0 4px 15px rgba(0, 191, 165, 0.3);
+}
+
+.btnSecondary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 191, 165, 0.4);
+}
+
+.btnPrimary:active,
+.btnSecondary:active {
+  transform: translateY(0);
+}
+
+/* ========== STATISTICS ========== */
+
+.statistics {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.statCard {
+  border-left: 4px solid #00BFA5;
+  padding-left: 16px;
+  transition: transform 0.2s ease;
+}
+
+.statCard:hover {
+  transform: translateX(5px);
+}
+
+.statValue {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1A1A1A;
+  margin-bottom: 4px;
+  line-height: 1;
+}
+
+.statLabel {
+  font-size: 14px;
+  color: #666666;
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* ========== RIGHT CONTENT ========== */
+
+.rightContent {
+  flex: 1;
+  max-width: 600px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imageContainer {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.studentIllustration {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.boyImage {
+  position: relative;
+  z-index: 2;
+  background: linear-gradient(135deg, #FFF3E0 0%, #FFE0B2 100%);
+  border-radius: 50%;
+  padding: 30px;
+  box-shadow: 0 10px 40px rgba(255, 152, 0, 0.2);
+}
+
+.girlImage {
+  position: relative;
+  z-index: 3;
+  background: linear-gradient(135deg, #E0F7FA 0%, #B2EBF2 100%);
+  border-radius: 50%;
+  padding: 30px;
+  box-shadow: 0 10px 40px rgba(0, 191, 165, 0.2);
+  margin-top: 50px;
+}
+
+/* ========== DECORATIVE ELEMENTS ========== */
+
+.decorStar {
+  position: absolute;
+  font-size: 24px;
+  animation: twinkle 2s ease-in-out infinite;
+  z-index: 1;
+}
+
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.5;
+    transform: scale(0.8);
+  }
+}
+
+.cloudDecor {
+  position: absolute;
+  bottom: 80px;
+  left: 20px;
+  font-size: 60px;
+  opacity: 0.6;
+  z-index: 1;
+}
+
+.ratingBadge {
+  position: absolute;
+  bottom: 40px;
+  right: 80px;
+  background: #FFFFFF;
+  padding: 12px 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  z-index: 4;
+  text-align: center;
+}
+
+.ratingStars {
+  font-size: 16px;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.ratingText {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333333;
+  margin: 0;
+}
+
+/* ========== BACKGROUND LABEL ========== */
+
+.backgroundLabel {
+  position: absolute;
+  top: 30px;
+  left: 80px;
+  font-size: 13px;
+  color: #BBBBBB;
+  font-weight: 500;
+  z-index: 1;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+@media (max-width: 1200px) {
+  .container {
+    padding: 0 60px;
+    gap: 40px;
+  }
+
+  .mainHeading {
+    font-size: 48px;
+  }
+
+  .imageContainer {
+    height: 450px;
+  }
+}
+
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+    padding: 0 40px;
+    text-align: center;
+  }
+
+  .leftContent {
+    max-width: 100%;
+    align-items: center;
+  }
+
+  .decorativeBirds {
+    justify-content: center;
+  }
+
+  .mainHeading {
+    font-size: 42px;
+  }
+
+  .description {
+    max-width: 100%;
+  }
+
+  .ctaButtons {
+    justify-content: center;
+  }
+
+  .statistics {
+    justify-content: center;
+  }
+
+  .rightContent {
+    max-width: 100%;
+  }
+
+  .imageContainer {
+    height: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 60px 0 80px;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .mainHeading {
+    font-size: 36px;
+  }
+
+  .ctaButtons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btnPrimary,
+  .btnSecondary {
+    width: 100%;
+  }
+
+  .statistics {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .statCard {
+    text-align: left;
+  }
+
+  .imageContainer {
+    height: 350px;
+  }
+
+  .studentIllustration {
+    gap: 20px;
+    flex-direction: column;
+  }
+
+  .boyImage,
+  .girlImage {
+    padding: 20px;
+  }
+
+  .boyImage span,
+  .girlImage span {
+    font-size: 80px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .mainHeading {
+    font-size: 28px;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+
+  .statValue {
+    font-size: 28px;
+  }
+
+  .backgroundLabel {
+    left: 20px;
+  }
+}

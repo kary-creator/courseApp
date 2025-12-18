@@ -1,0 +1,412 @@
+/* Header.module.css - Exact Figma Design */
+
+.header {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #FFFFFF;
+}
+
+/* ========== TOP BAR ========== */
+
+.topBar {
+  background-color: #00BFA5;
+  height: 40px;
+  color: #FFFFFF;
+  font-size: 13px;
+}
+
+.topBarContainer {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 80px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.topBarLeft,
+.topBarCenter,
+.topBarRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.workingHours {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.clockIcon,
+.locationIcon {
+  font-size: 14px;
+  line-height: 1;
+}
+
+.topBarText {
+  font-size: 13px;
+  font-weight: 400;
+  color: #FFFFFF;
+  line-height: 1;
+}
+
+/* Social Media */
+.socialMedia {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-right: 20px;
+}
+
+.socialIcon {
+  color: #FFFFFF;
+  font-size: 16px;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.socialIcon:hover {
+  opacity: 0.8;
+}
+
+/* Language Selector */
+.languageSelector {
+  position: relative;
+}
+
+.languageButton {
+  background-color: #FF9800;
+  color: #FFFFFF;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+  height: 32px;
+}
+
+.languageButton:hover {
+  background-color: #FB8C00;
+}
+
+.languageIcon {
+  font-size: 14px;
+  line-height: 1;
+}
+
+.languageText {
+  font-size: 13px;
+  line-height: 1;
+}
+
+.dropdownArrow {
+  font-size: 8px;
+  line-height: 1;
+}
+
+.languageDropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 4px;
+  background-color: #FFFFFF;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  min-width: 120px;
+  overflow: hidden;
+  z-index: 10;
+}
+
+.languageOption {
+  width: 100%;
+  padding: 10px 16px;
+  border: none;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  font-size: 13px;
+  color: #333333;
+  transition: background-color 0.2s ease;
+}
+
+.languageOption:hover {
+  background-color: #F5F7FA;
+}
+
+.languageOption.active {
+  background-color: #E8F5F3;
+  color: #00BFA5;
+  font-weight: 600;
+}
+
+/* ========== MAIN HEADER ========== */
+
+.mainHeader {
+  background-color: #FFFFFF;
+  height: 80px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.mainHeaderContainer {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 80px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.logoIcon {
+  font-size: 28px;
+  line-height: 1;
+}
+
+.logoText {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1A1A1A;
+  letter-spacing: -0.5px;
+}
+
+/* Navigation */
+.navigation {
+  flex: 1;
+}
+
+.navList {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 36px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navItem {
+  position: relative;
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #333333;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 8px 4px;
+  transition: color 0.2s ease;
+  cursor: pointer;
+}
+
+.navLink:hover {
+  color: #00BFA5;
+}
+
+.navArrow {
+  font-size: 8px;
+  margin-left: 2px;
+  line-height: 1;
+}
+
+/* Dropdown */
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-top: 8px;
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  min-width: 200px;
+  padding: 8px 0;
+  z-index: 100;
+}
+
+.dropdownContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.dropdownItem {
+  padding: 12px 20px;
+  color: #333333;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.dropdownItem:hover {
+  background-color: #F5F7FA;
+  color: #00BFA5;
+}
+
+/* Header Actions */
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-shrink: 0;
+}
+
+.iconButton {
+  background: none;
+  border: none;
+  color: #333333;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease;
+  line-height: 1;
+}
+
+.iconButton:hover {
+  color: #00BFA5;
+}
+
+.contactButton {
+  background-color: #FF9800;
+  color: #FFFFFF;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.contactButton:hover {
+  background-color: #FB8C00;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 152, 0, 0.3);
+}
+
+.contactButton:active {
+  transform: translateY(0);
+}
+
+
+@media (max-width: 1200px) {
+  .topBarContainer,
+  .mainHeaderContainer {
+    padding: 0 60px;
+  }
+
+  .navList {
+    gap: 28px;
+  }
+
+  .navLink {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 992px) {
+  .topBar {
+    display: none;
+  }
+
+  .mainHeaderContainer {
+    padding: 0 40px;
+  }
+
+  .navigation {
+    display: none;
+  }
+
+  .headerActions {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .mainHeader {
+    height: 70px;
+  }
+
+  .mainHeaderContainer {
+    padding: 0 20px;
+  }
+
+  .logoText {
+    font-size: 20px;
+  }
+
+  .contactButton {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .headerActions {
+    gap: 12px;
+  }
+
+  .iconButton {
+    font-size: 18px;
+    padding: 6px;
+  }
+
+  .contactButton {
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+}
+
+
+
+.navLink:focus-visible,
+.iconButton:focus-visible,
+.contactButton:focus-visible,
+.languageButton:focus-visible {
+  outline: 2px solid #00BFA5;
+  outline-offset: 2px;
+}
+
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dropdown,
+.languageDropdown {
+  animation: fadeIn 0.2s ease;
+}

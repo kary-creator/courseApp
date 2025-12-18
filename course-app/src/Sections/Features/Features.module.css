@@ -1,0 +1,286 @@
+
+.features {
+  padding: 80px 0;
+  background-color: #FFFFFF;
+  width: 100%;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 80px;
+}
+
+
+.cardsWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+
+.featureCard {
+  flex: 1;
+  max-width: 380px;
+  background-color: #F0F2F5;
+  border-radius: 24px;
+  padding: 48px 36px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 380px;
+  position: relative;
+}
+
+.featuredCard {
+  background-color: #00BFA5 !important;
+  border-radius: 32px;
+  padding: 56px 40px;
+  transform: scale(1.06);
+  box-shadow: 0 16px 40px rgba(0, 191, 165, 0.25);
+  z-index: 2;
+}
+
+.featureCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+.featuredCard:hover {
+  transform: scale(1.08) translateY(-8px);
+  box-shadow: 0 20px 48px rgba(0, 191, 165, 0.35);
+}
+
+
+.iconCircle {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background-color: #00BFA5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 28px;
+  box-shadow: 0 8px 24px rgba(0, 191, 165, 0.2);
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.featuredCard .iconCircle {
+  background-color: #FFFFFF;
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.3);
+}
+
+.featureCard:hover .iconCircle {
+  transform: scale(1.12) rotate(8deg);
+}
+
+.iconImage {
+  font-size: 44px;
+  line-height: 1;
+}
+
+
+
+.cardTitle {
+  font-size: 17px;
+  font-weight: 700;
+  color: #1A1A1A;
+  margin: 0 0 18px 0;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  line-height: 1.3;
+}
+
+.titleFeatured {
+  color: #FFFFFF;
+}
+
+
+.cardDescription {
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: #6B7280;
+  margin: 0;
+  max-width: 280px;
+  font-weight: 400;
+}
+
+.descriptionFeatured {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+
+@media (max-width: 1200px) {
+  .container {
+    padding: 0 60px;
+  }
+
+  .cardsWrapper {
+    gap: 24px;
+  }
+
+  .featureCard {
+    max-width: 340px;
+    padding: 42px 32px;
+    min-height: 360px;
+  }
+
+  .featuredCard {
+    padding: 50px 36px;
+  }
+
+  .iconCircle {
+    width: 88px;
+    height: 88px;
+  }
+
+  .iconImage {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 992px) {
+  .features {
+    padding: 60px 0;
+  }
+
+  .container {
+    padding: 0 40px;
+  }
+
+  .cardsWrapper {
+    flex-direction: column;
+    gap: 28px;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .featureCard {
+    max-width: 100%;
+    min-height: auto;
+  }
+
+  .featuredCard {
+    transform: scale(1);
+    border-radius: 28px;
+  }
+
+  .featuredCard:hover {
+    transform: scale(1.02) translateY(-8px);
+  }
+}
+
+@media (max-width: 768px) {
+  .features {
+    padding: 50px 0;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .cardsWrapper {
+    gap: 20px;
+  }
+
+  .featureCard {
+    padding: 38px 28px;
+    border-radius: 20px;
+  }
+
+  .featuredCard {
+    padding: 42px 32px;
+    border-radius: 24px;
+  }
+
+  .iconCircle {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 24px;
+  }
+
+  .iconImage {
+    font-size: 36px;
+  }
+
+  .cardTitle {
+    font-size: 16px;
+    margin-bottom: 16px;
+  }
+
+  .cardDescription {
+    font-size: 13.5px;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .featureCard {
+    padding: 32px 24px;
+  }
+
+  .featuredCard {
+    padding: 36px 28px;
+  }
+
+  .iconCircle {
+    width: 72px;
+    height: 72px;
+  }
+
+  .iconImage {
+    font-size: 32px;
+  }
+
+  .cardTitle {
+    font-size: 15px;
+  }
+
+  .cardDescription {
+    font-size: 13px;
+  }
+}
+
+
+.featureCard:focus-visible {
+  outline: 3px solid #00BFA5;
+  outline-offset: 4px;
+}
+
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.featureCard {
+  animation: fadeInUp 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  animation-fill-mode: both;
+}
+
+.featureCard:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.featureCard:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.featureCard:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.featuredCard {
+  animation: fadeInUp 0.6s cubic-bezier(0.4, 0, 0.2, 1) 0.2s;
+  animation-fill-mode: both;
+}

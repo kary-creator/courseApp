@@ -1,0 +1,69 @@
+                                                 INTRODUCTION TO REACT
+React is a Javascript library that aims to simply the development of visual interfaces.
+React is used to build single page applications.
+React focuses on just one thing-building user interfaces
+We describe the React on how to build the actual UI – React is declarative
+React allows us to create reusable UI components.
+Component is a piece of the UI that has its own logic and appearance.
+
+             DOCUMENT OBJECT MODEL
+Javascript uses DOM to perform multiple tasks such as creating and deleting elements on the web page
+Using DOM, we can add or remove HTML elements
+It is created by the browser when a web page is rendered
+                 Virtual DOM
+It is lightweight,a copy of the real DOM stored in a memory.
+This makes react applications faster and more efficient, especially for large applications
+How it works:
+	React creates a new virtual DOM
+	Change in state occurs
+	It updates only the changed parts in the real DOM
+              React Elements
+	React elements are javascript objects that describe what the UI should look like
+	React elements are not HTML,they are virtual descriptions
+	They are created using JSX or  React.createElement()
+Javascript HTML DOM Elements
+This are the tags that javascript can access and control using the DOM.
+a)	Document .querySelectorAll
+This only selects the First element that matches the tag.
+b)	Document.getElementByTagName
+This selects all the elements that have the tag name targeted and in this case all the divs in the html document will be selected
+c)	Document.getElementById
+This only gets an element that has Id
+d)	Document.getElementByClassName
+It selects all the elements that have the class name that has been targeted.
+
+Hooks and UseState
+Hook allow function components to use features like state
+useState - Returns a value and a function to update it
+-	When state changes, react re-renders the UI automatically
+-	Creates a state variable.
+             Events in React
+Event names use CamelCase
+React handles events like clicks using javascripts functions
+ Reusable Components
+React encourages the creation of reusable components
+Instead of hardcoding values, components can accept props and behave differently depending on what  is passed to them
+Controlled Components
+In React forms, inputs are usually controlled using state.ie the value of the input is stored in state, and any change to the input updates the state
+Controlled components make form handling more predictable and easier to debug
+      REACT HOOKS
+This are special functions that let function components store data, manage state, and respond to changes in the Application.
+            The useEffect Hook
+Some actions do not belong directly inside the rendering logic. These actions are called side effects, examples include updating the page title, fetching, or logging values
+UseEffect hook is used to handle side effects in function components.
+React runs the effect after rendering,and it can also clean up the effect when the component is removed.
+           Advanced React hooks
+UseMemo Hook
+Is similar to usecallback and helps improve performance .It is for storing the results of expensive operations
+UseContext Hook
+This prevents the creating of multiple props. The userContext hook removes the unsual looking render props pattern that was required in consuming react context before useContext gives us a simple function to access the data we provided on the value prop of the context provider in any child component
+
+useCallback Hook
+This prevents callbacks from being recreated.Callback functions are names of functions that are called back within a parent component.
+Its common use is to have parent component with a state variable,but you want to update the state from a child component.
+UseReducer Hook
+This is used to manage complex state logic in react.
+Used when:
+-	Updates depend on previous state
+-	Many different actions can change state
+-	State has many values
